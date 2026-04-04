@@ -1,0 +1,7 @@
+v 4
+file . "tb_decodificador_2a4.vhdl" "edc19d485c1d02cf035e698b437866c7aebfe177" "20260404220735.744":
+  entity tb_decodificador_2a4 at 1( 0) + 0 on 13;
+  architecture behavioral of tb_decodificador_2a4 at 8( 135) + 0 on 14;
+file . "decodificador_2a4.vhdl" "640ed88e839bb2fccc2616b8f525bb915ae7d0f7" "20260404220724.068":
+  entity decodificador_2a4 at 1( 0) + 0 on 11;
+  architecture behavioral of decodificador_2a4 at 11( 214) + 0 on 12;

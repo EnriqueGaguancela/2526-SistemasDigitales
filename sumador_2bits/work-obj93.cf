@@ -1,0 +1,7 @@
+v 4
+file . "tb_sumador_2bits.vhdl" "7a5d2f07946ffb5b76907b00230698f6448b5521" "20260404171310.877":
+  entity tb_sumador_2bits at 1( 0) + 0 on 13;
+  architecture behavioral of tb_sumador_2bits at 9( 158) + 0 on 14;
+file . "sumador_2bits.vhdl" "a695a01d82636a7862070f97294906952ad65770" "20260404171259.360":
+  entity sumador_2bits at 1( 0) + 0 on 11;
+  architecture behavioral of sumador_2bits at 14( 482) + 0 on 12;

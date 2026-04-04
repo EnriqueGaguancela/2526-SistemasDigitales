@@ -1,0 +1,147 @@
+$date
+  Sat Apr 04 12:13:33 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module tb_sumador_2bits $end
+$var reg 2 ! a[1:0] $end
+$var reg 2 " b[1:0] $end
+$var reg 2 # sum[1:0] $end
+$var reg 1 $ carry_out $end
+$scope module uut $end
+$var reg 2 % a[1:0] $end
+$var reg 2 & b[1:0] $end
+$var reg 2 ' sum[1:0] $end
+$var reg 1 ( carry_out $end
+$var reg 1 ) c0 $end
+$var reg 1 * c1 $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b00 !
+b00 "
+b00 #
+0$
+b00 %
+b00 &
+b00 '
+0(
+0)
+0*
+#10000000
+b01 "
+b01 #
+b01 &
+b01 '
+#20000000
+b10 "
+b10 #
+b10 &
+b10 '
+#30000000
+b11 "
+b11 #
+b11 &
+b11 '
+#40000000
+b01 !
+b00 "
+b01 #
+b01 %
+b00 &
+b01 '
+#50000000
+b01 "
+b10 #
+b01 &
+b10 '
+1)
+#60000000
+b10 "
+b11 #
+0$
+b10 &
+b11 '
+0(
+0)
+0*
+#70000000
+b11 "
+b00 #
+1$
+b11 &
+b00 '
+1(
+1)
+1*
+#80000000
+b10 !
+b00 "
+b10 #
+0$
+b10 %
+b00 &
+b10 '
+0(
+0)
+0*
+#90000000
+b01 "
+b11 #
+b01 &
+b11 '
+#100000000
+b10 "
+b00 #
+1$
+b10 &
+b00 '
+1(
+1*
+#110000000
+b11 "
+b01 #
+b11 &
+b01 '
+#120000000
+b11 !
+b00 "
+b11 #
+0$
+b11 %
+b00 &
+b11 '
+0(
+0*
+#130000000
+b01 "
+b00 #
+1$
+b01 &
+b00 '
+1(
+1)
+1*
+#140000000
+b10 "
+b01 #
+b10 &
+b01 '
+0)
+#150000000
+b11 "
+b10 #
+b11 &
+b10 '
+1)

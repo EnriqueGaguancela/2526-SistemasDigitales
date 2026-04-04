@@ -1,0 +1,7 @@
+v 4
+file . "tb_comparador_2bits_assert.vhdl" "159865bbb87557f58e85bb908c8e7468baa0affc" "20260404231458.270":
+  entity tb_comparador_2bits at 1( 0) + 0 on 17;
+  architecture behavioral of tb_comparador_2bits at 8( 133) + 0 on 18;
+file . "comparador_2bits.vhdl" "c27dc0be17c310223d2c8ae945a0e81a1d12f919" "20260404231448.240":
+  entity comparador_2bits at 1( 0) + 0 on 15;
+  architecture behavioral of comparador_2bits at 15( 334) + 0 on 16;
